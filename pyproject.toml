@@ -1,0 +1,21 @@
+[project]
+name = "world-painter"
+version = "0.1.0"
+description = "Aplikacja desktopowa do rysowania map, wydzielania prowincji oraz edycji atrybutów grafu prowincji i granic."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6>=6.7",
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "Pillow>=10.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
